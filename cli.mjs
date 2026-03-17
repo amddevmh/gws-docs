@@ -29,16 +29,19 @@ function parseOptions(args) {
     const next = args[index + 1];
 
     if (current === "--folder-id") {
+      if (!next || next.startsWith("--")) throw new Error("--folder-id requires a value");
       options.folderId = next;
       index += 1;
       continue;
     }
     if (current === "--folder-name") {
+      if (!next || next.startsWith("--")) throw new Error("--folder-name requires a value");
       options.folderName = next;
       index += 1;
       continue;
     }
     if (current === "--parent-id") {
+      if (!next || next.startsWith("--")) throw new Error("--parent-id requires a value");
       options.parentId = next;
       index += 1;
       continue;
@@ -51,6 +54,10 @@ function parseOptions(args) {
 }
 
 function applyDestinationOverrides(spec, options) {
+  if (options.folderId && options.folderName) {
+    throw new Error("Pass either --folder-id or --folder-name, not both.");
+  }
+
   const destination = { ...(spec.destination ?? {}) };
 
   if (options.folderId) {
