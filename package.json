@@ -1,0 +1,29 @@
+{
+  "name": "gws-docs",
+  "version": "0.1.0",
+  "description": "A thin reusable layer on top of gws for creating formatted Google Docs in Drive",
+  "type": "module",
+  "bin": {
+    "gws-docs": "./cli.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "lib",
+    "README.md"
+  ],
+  "keywords": [
+    "google-workspace",
+    "google-docs",
+    "google-drive",
+    "gws",
+    "agents"
+  ],
+  "license": "MIT",
+  "author": "Ahmed Mouelhi",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "render:example": "node ./cli.mjs render ./examples/ai-workflow-spec.json --folder-name folder_created_by_ai"
+  }
+}

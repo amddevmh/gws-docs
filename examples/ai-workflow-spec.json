@@ -1,0 +1,64 @@
+{
+  "title": "AI Workflow Renderer Demo",
+  "subtitle": "Generated from a reusable gws-docs JSON spec",
+  "sections": [
+    {
+      "heading": "Executive Summary",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This demo shows how an agent can describe a document with structured data and let a shared renderer handle Google Docs formatting and Drive placement."
+        }
+      ]
+    },
+    {
+      "heading": "Workflow",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "numbered_list",
+          "items": [
+            "Gather the user goal and required output shape.",
+            "Write a strict JSON spec instead of raw Docs API requests.",
+            "Render the Google Doc through the shared gws-docs CLI.",
+            "Return the created document and folder IDs."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Design Rules",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "bullet_list",
+          "items": [
+            "Keep content and formatting responsibilities separate.",
+            "Use one house style for all generated documents.",
+            "Prefer stable folder IDs for production automations."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Reference",
+      "level": 1,
+      "blocks": [
+        {
+          "type": "key_value",
+          "items": [
+            {
+              "label": "Workspace",
+              "value": "codex-magic"
+            },
+            {
+              "label": "Folder",
+              "value": "folder_created_by_ai"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
